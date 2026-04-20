@@ -23,6 +23,17 @@
         transform: translateY(0);
     }
 }
+.welcome {
+    opacity: 0;
+    transform: translateY(-2px);
+    animation: fadeInWelcome 20s ease forwards;
+}
+@keyframes fadeInWelcome {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 .nav {
     list-style: none;
     display: flex;
@@ -81,14 +92,24 @@
 .hero-title {
     text-align: center;
     color: #Be123c;
+    opacity: 0;
+    transform: translateY(-2px);
+    animation: fadeInHero-title 10s ease backwards;
 }
+@keyframes fadeInHero-title {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 
 .welcome {
     width: 500px;
     text-align: center;
     align-items: center;
-    margin-left: 60px;
-    color: #89606b;
+    margin-left: 80px;
+    color: #753244;
 }
 
 .hero-img {
